@@ -1,0 +1,9 @@
+body{
+    background: url("../img/minion.jpg")center no-repeat;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-color: #000;
+
+}
